@@ -1,0 +1,16 @@
+.venv/
+.bundle/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.env
+*.gem
+coverage/
+tmp/
+.ruby-lsp/
+.DS_Store
